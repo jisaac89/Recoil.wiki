@@ -1,0 +1,5 @@
+Align
+
+`<Align>`
+ `{children}`
+`</Align>`
